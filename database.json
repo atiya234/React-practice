@@ -1,0 +1,295 @@
+{
+  "products": [
+    {
+      "name": "Floral Maxi Dress with elegant colors",
+      "category": "Women's Fashion ",
+      "price": 1499,
+      "rating": 4.8,
+      "description": "Elegant floral maxi dress crafted from soft, breathable fabric for a stylish everyday look.",
+      "image": "https://i.pinimg.com/736x/bd/00/30/bd00306ed77bf7e85997e4bd9dd5f6df.jpg",
+      "id": "Vc9mrUa-1CQ"
+    },
+    {
+      "name": "Casual Cotton Top",
+      "category": "Women's Fashion",
+      "price": 799,
+      "rating": 4.6,
+      "description": "Comfortable cotton top with a modern fit, perfect for casual outings and daily wear.",
+      "image": "https://i.pinimg.com/736x/f5/15/13/f515135452a0e9b37a45600ff69a2d96.jpg",
+      "id": "eE3Ghp4EMJc"
+    },
+    {
+      "name": "Denim Jacket",
+      "category": "Women's Fashion",
+      "price": 1999,
+      "rating": 4.7,
+      "description": "Classic denim jacket designed to complement every wardrobe with timeless style.",
+      "image": "https://i.pinimg.com/736x/77/65/4b/77654bf01764b897ef669c765e7ad640.jpg",
+      "id": "43FNStyyoKg"
+    },
+    {
+      "name": "Leather Handbag",
+      "category": "Women's Fashion",
+      "price": 2499,
+      "rating": 4.9,
+      "description": "Premium leather handbag featuring a spacious design and elegant finish.",
+      "image": "https://i.pinimg.com/1200x/d9/cb/d9/d9cbd952ebba3c0cd2e3ef09e8ec5615.jpg",
+      "id": "bqsZLltmvJ0"
+    },
+    {
+      "name": "Elegant Saree",
+      "category": "Women's Fashion",
+      "price": 2799,
+      "rating": 4.8,
+      "description": "Beautiful designer saree with premium fabric for festive and special occasions.",
+      "image": "https://i.pinimg.com/736x/88/65/af/8865afdfb6db4d8c4fb40fba9d8d3db8.jpg",
+      "id": "h_2hCuxdfg4"
+    },
+    {
+      "name": "Women's Heels",
+      "category": "Women's Fashion",
+      "price": 1899,
+      "rating": 4.7,
+      "description": "Stylish high heels that add elegance and confidence to every outfit.",
+      "image": "https://i.pinimg.com/736x/e0/e6/5a/e0e65a3dcaecdc29d4f8c27a06bcbfd8.jpg",
+      "id": "jaMC4ZpsL9s"
+    },
+    {
+      "name": "Classic White Shirt",
+      "category": "Men's Fashion",
+      "price": 1199,
+      "rating": 4.5,
+      "description": "Premium cotton white shirt perfect for both formal and casual occasions.",
+      "image": "https://i.pinimg.com/236x/ba/0b/19/ba0b1976e232b35b7583f4529a3be125.jpg",
+      "id": "ApbqIw-vg88"
+    },
+    {
+      "name": "Slim Fit Jeans",
+      "category": "Men's Fashion",
+      "price": 1799,
+      "rating": 4.7,
+      "description": "Comfortable slim-fit jeans designed for a modern everyday look.",
+      "image": "https://i.pinimg.com/1200x/61/f3/71/61f3717705c8689be687c218dc62cbc3.jpg",
+      "id": "O9ZVmLTFWxg"
+    },
+    {
+      "name": "Casual Hoodie",
+      "category": "Men's Fashion",
+      "price": 1599,
+      "rating": 4.6,
+      "description": "Soft fleece hoodie offering warmth, comfort, and everyday style.",
+      "image": "https://i.pinimg.com/736x/1a/94/07/1a94070352908889ddb030171c2db256.jpg",
+      "id": "5EfQsb7RHfc"
+    },
+    {
+      "name": "Running Sneakers",
+      "category": "Men's Fashion",
+      "price": 2999,
+      "rating": 4.9,
+      "description": "Lightweight running shoes with superior comfort and durability.",
+      "image": "https://i.pinimg.com/1200x/a0/ee/37/a0ee3744f7805d129ae95f467f3022a2.jpg",
+      "id": "UV1BQFinQ2g"
+    },
+    {
+      "name": "Formal Blazer",
+      "category": "Men's Fashion",
+      "price": 3499,
+      "rating": 4.8,
+      "description": "Tailored blazer with a premium finish for professional occasions.",
+      "image": "https://i.pinimg.com/736x/7c/4f/6f/7c4f6fb996d53e08d0b5d8d68d5f6b64.jpg",
+      "id": "bqCUZu28X0I"
+    },
+    {
+      "name": "Leather Wallet",
+      "category": "Men's Fashion",
+      "price": 999,
+      "rating": 4.5,
+      "description": "Genuine leather wallet with multiple compartments and elegant design.",
+      "image": "https://i.pinimg.com/736x/96/5d/17/965d17a1bfb77f8d0f78d8e0c3d7d3a0.jpg",
+      "id": "o8W1M0vaVCU"
+    },
+    {
+      "name": "Gold Necklace",
+      "category": "Jewelry",
+      "price": 1999,
+      "rating": 4.8,
+      "description": "Elegant gold-plated necklace that complements every outfit.",
+      "image": "https://i.pinimg.com/736x/56/05/e0/5605e054f6f46d9f603f9c23c35d4ff1.jpg",
+      "id": "o_5QxUUpAm4"
+    },
+    {
+      "name": "Diamond rose gold ring",
+      "category": "Jewelry",
+      "price": 3499,
+      "rating": 5,
+      "description": "Sparkling diamond ring crafted for unforgettable moments.",
+      "image": "https://i.pinimg.com/1200x/12/4d/e3/124de39998a3d31b514d2e4b1272e0b6.jpg",
+      "id": "b6cmNEN7Jzg"
+    },
+    {
+      "name": "Pearl Earrings",
+      "category": "Jewelry",
+      "price": 999,
+      "rating": 4.7,
+      "description": "Classic pearl earrings that add timeless elegance.",
+      "image": "https://i.pinimg.com/1200x/e9/b7/b5/e9b7b56df7e9a28b242b3aec60a72515.jpg",
+      "id": "tgILl0w70wo"
+    },
+    {
+      "name": "Silver Bracelet",
+      "category": "Jewelry",
+      "price": 1299,
+      "rating": 4.6,
+      "description": "Elegant silver bracelet designed for everyday wear.",
+      "image": "https://i.pinimg.com/736x/b1/67/be/b167be455b6a65177a880c9b1facc8bf.jpg",
+      "id": "y3ccs6yqaZc"
+    },
+    {
+      "name": "Rose Gold Watch",
+      "category": "Jewelry",
+      "price": 2999,
+      "rating": 4.9,
+      "description": "Luxury rose gold watch with a premium stainless steel finish.",
+      "image": "https://i.pinimg.com/736x/8d/7d/f3/8d7df322a887b1c4cf5f8c7fef92a43c.jpg",
+      "id": "X4RCif5Mr_Q"
+    },
+    {
+      "name": "Crystal Pendant",
+      "category": "Jewelry",
+      "price": 1599,
+      "rating": 4.8,
+      "description": "Beautiful crystal pendant perfect for parties and celebrations.",
+      "image": "https://i.pinimg.com/736x/74/fd/77/74fd77f90a1a2d3c682ba83a77d02d43.jpg",
+      "id": "0GuPJyVU4eA"
+    },
+    {
+      "name": "Charm Bracelet",
+      "category": "Jewelry",
+      "price": 1399,
+      "rating": 4.7,
+      "description": "Stylish charm bracelet with a trendy and elegant finish.",
+      "image": "https://i.pinimg.com/736x/4a/13/66/4a1366bb6f1b42c9a7c3b5d0b22e0d64.jpg",
+      "id": "hiZIhw6L4Vc"
+    },
+    {
+      "name": "Luxury Anklet",
+      "category": "Jewelry",
+      "price": 899,
+      "rating": 4.6,
+      "description": "Minimalist luxury anklet crafted for a graceful everyday look.",
+      "image": "https://i.pinimg.com/736x/f2/79/78/f2797855fba3f1f0d7a3d2b42b4cfb13.jpg",
+      "id": "6dWaJq6IAA8"
+    },
+    {
+      "name": "Jeans",
+      "category": "women's",
+      "price": "1200",
+      "rating": "4.4",
+      "description": "premium qualilty",
+      "image": "",
+      "id": "Z3rLYGW9SU4"
+    },
+    {
+      "name": "Jeans",
+      "category": "women's",
+      "price": "1200",
+      "rating": "4.4",
+      "description": "premium qualilty",
+      "image": "",
+      "id": "xXtocRm90Xk"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "SHDGVM5bOSo"
+    },
+    {
+      "id": "9YVsMbiDX3Y"
+    },
+    {
+      "id": "y6NZ1QfRLGU"
+    },
+    {
+      "id": "INg-baVN6x8"
+    },
+    {
+      "productId": "iqJBRGsizhc",
+      "name": "Atiya",
+      "rating": "4.4",
+      "Comment": "",
+      "comment": "“This product is amazing! The quality is excellent and I absolutely love it. ❤️”",
+      "id": "5fp_3bwsgow"
+    },
+    {
+      "productId": "iqJBRGsizhc",
+      "name": "Nishat",
+      "rating": "",
+      "comment": "",
+      "id": "4UfQZ05d9AM"
+    },
+    {
+      "productId": "Vc9mrUa-1CQ",
+      "name": "Mahek",
+      "rating": "4.4",
+      "comment": "“This product is amazing! The quality is excellent and I absolutely love it. ❤️”",
+      "id": "6XsCEtsIrMA"
+    },
+    {
+      "productId": "Vc9mrUa-1CQ",
+      "name": "",
+      "rating": "",
+      "comment": "",
+      "id": "NSBHTiHn84U"
+    },
+    {
+      "productId": "Vc9mrUa-1CQ",
+      "name": "",
+      "rating": "",
+      "comment": "",
+      "id": "MpB4qCYV4E0"
+    },
+    {
+      "productId": "Vc9mrUa-1CQ",
+      "name": "Mahek",
+      "rating": "4.4",
+      "comment": "“This product is amazing! The quality is excellent and I absolutely love it. ❤️”",
+      "id": "sQhkrri78jQ"
+    },
+    {
+      "productId": "eE3Ghp4EMJc",
+      "name": "Chandrika",
+      "rating": "4.4",
+      "comment": "“Beautiful product and great quality. Totally worth the price!”",
+      "id": "qWKaev5M8u4"
+    },
+    {
+      "productId": "eE3Ghp4EMJc",
+      "name": "",
+      "rating": "",
+      "comment": "",
+      "id": "CM_5hropXa0"
+    },
+    {
+      "productId": "eE3Ghp4EMJc",
+      "name": "Likhita",
+      "rating": "5",
+      "comment": "stunning product quality",
+      "id": "WLysdLRTHbw"
+    },
+    {
+      "productId": "Vc9mrUa-1CQ",
+      "name": "sravani",
+      "rating": "5",
+      "comment": "stunning product quality",
+      "id": "wpIrZYoBrkc"
+    },
+    {
+      "productId": "O9ZVmLTFWxg",
+      "name": "ATIYA NISHAT",
+      "rating": "4.4",
+      "comment": "Love the fit and quality of these pants!",
+      "id": "_U-zgLU_hsQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

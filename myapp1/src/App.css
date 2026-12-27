@@ -1,0 +1,267 @@
+nav .navbar-brand span {
+color: #1F2937;
+font-weight: bold;
+font-family: "Playfair Display", serif;
+font-size: 1.5rem;
+}
+
+nav .navbar-brand {
+  color : #FF4D94;
+  font-weight: bold;
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+}
+
+.women-slider{
+    background: linear-gradient(135deg, #FFF0F5, #FFD6E8);
+    width: 100%;
+    height: 500px;
+   
+    
+}
+.women-slider button{
+    background-color: #FF4D94;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+   
+    border-radius: 5px;
+
+}
+
+button:hover {
+    background-color: #cf8dae;
+}
+
+.women-slider img{
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.women-slider h1 , p{
+  color: black;
+}
+
+.men-slider{
+    background: linear-gradient(135deg, #111827, #374151);
+    width: 100%;
+    height: 500px;
+   
+    padding: 50px;
+   
+}
+.men-slider h1 , h5{
+  color: white;
+  font-family: "Playfair Display", serif;
+
+}
+.men-slider p{
+  color: white;
+}
+
+.men-slider button{
+    background-color:  #FFFFFF;
+    color: #111827;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+   
+    border-radius: 5px;
+
+}
+
+.men-slider button:hover{
+  background-color: #FF4D94;
+  color:white;
+}
+
+.jewelry-slider{
+  background: linear-gradient(135deg,#FFF8E7,#F5D78E);
+  width: 100%;
+  height: 500px;
+}
+.jewelry-slider h1 ,h5{
+  font-family: "Playfair Display", serif;
+  color: black;
+
+}
+.jewelry-slider button{
+  background-color: #B8860B;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+.jewelry-slider button:hover{
+  background-color: #FF4D94;
+  color:white;
+}
+
+.about-page{
+    background: linear-gradient(135deg,#FFF5F7,#E9D5FF);
+}
+
+.about-content img{
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-content h2 {
+  font-family: "Playfair Display", serif;
+  color: #1F2937;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+.about-hero{
+  text-align: center;
+  padding: 50px 20px;
+}
+.about-hero h1{
+  font-family: "Playfair Display", serif;
+  color: #1F2937;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.mission-section{
+  padding: 50px 20px;
+}
+
+.mission-section h2{
+  font-family: "Playfair Display", serif;
+  color: #1F2937;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.why-section h2, h4{
+  font-family: "Playfair Display", serif;
+  color: #1F2937;
+  font-weight: bold;
+
+}
+.about-card {
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.cat-section{
+  background: linear-gradient(135deg,#FFF5F7,#E9D5FF);
+  padding: 50px 20px;
+}
+
+.cat-section h1, h5{
+  font-family: "Playfair Display", serif;
+  color: #1F2937;
+  font-weight: bold;
+}
+
+.cat-section img{
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cat-section button{
+  background-color:#1F2937;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+.cat-section button:hover{
+  background-color:#374151;
+  color:white;
+}
+
+.product-section img{
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.product-section h1{
+  font-family: "Playfair Display", serif;
+  color: #1F2937;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px 10px;
+}
+.product-section h6{
+  text-align: center;
+  padding: 10px 20px;
+}
+.product-section {
+  background: linear-gradient(135deg,#FFF5F7,#E9D5FF)
+}
+
+.contact-heading{
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #1F2937;
+}
+
+.contact-subheading{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    color: #6B7280;
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.card{
+    border-radius: 20px;
+}
+
+.form-control{
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-control:focus{
+    border-color: #FF4D94;
+    box-shadow: 0 0 0 0.2rem rgba(255,77,148,0.2);
+}
+
+.btn-dark{
+    padding: 10px 25px;
+    border-radius: 30px;
+}
+
+form span{
+  color:"red"
+}
+
+aside {
+  padding: 50px 20px;
+  border-right: 1px solid grey;
+}
+
+aside button{
+  width: 100%;
+  height: 50px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 10px;
+}
+
+aside button:hover{
+  background-color:#111827;
+  color: white;
+}
